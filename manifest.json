@@ -1,0 +1,27 @@
+
+{
+  "manifest_version": 3,
+  "name": "LinkLoom - Multiple URL Opener",
+  "version": "5.2",
+  "description": "Open multiple URLs fast. Clean formatting, batch launch with delays, fetch current tabs, no tracking or remote storage.",
+  "permissions": ["tabs", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "LinkLoom",
+    "default_icon": {
+        "16": "icons/tab-icon.png",
+        "32": "icons/tab-icon.png",
+        "48": "icons/tab-icon.png",
+        "128": "icons/tab-icon.png"
+    },
+    "default_popup": "index.html"
+  },
+  "icons": {
+    "16": "icons/tab-icon.png",
+    "32": "icons/tab-icon.png",
+    "48": "icons/tab-icon.png",
+    "128": "icons/tab-icon.png"
+  }
+}

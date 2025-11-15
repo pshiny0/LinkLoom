@@ -2,7 +2,7 @@
 {
   "manifest_version": 3,
   "name": "LinkLoom - Multiple URL Opener",
-  "version": "5.2",
+  "version": "5.3",
   "description": "Open multiple URLs fast. Clean formatting, batch launch with delays, fetch current tabs, no tracking or remote storage.",
   "permissions": ["tabs", "storage"],
   "background": {
